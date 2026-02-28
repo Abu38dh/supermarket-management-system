@@ -1,0 +1,105 @@
+C:\Users\--------------------\source\repos\project\project\bin\Debug\project.exe.config
+C:\Users\--------------------\source\repos\project\project\bin\Debug\project.exe
+C:\Users\--------------------\source\repos\project\project\bin\Debug\project.pdb
+C:\Users\--------------------\source\repos\project\project\obj\Debug\project.csproj.AssemblyReference.cache
+C:\Users\--------------------\source\repos\project\project\obj\Debug\project.Properties.Resources.resources
+C:\Users\--------------------\source\repos\project\project\obj\Debug\project.csproj.GenerateResource.cache
+C:\Users\--------------------\source\repos\project\project\obj\Debug\project.csproj.CoreCompileInputs.cache
+C:\Users\--------------------\source\repos\project\project\obj\Debug\project.exe
+C:\Users\--------------------\source\repos\project\project\obj\Debug\project.pdb
+C:\Users\--------------------\source\repos\project\project\obj\Debug\project.main_form.resources
+C:\Users\--------------------\source\repos\project\project\obj\Debug\project.dashbord.resources
+C:\Users\--------------------\source\repos\project\project\obj\Debug\project.dash.resources
+C:\Users\--------------------\source\repos\project\project\obj\Debug\project.login.resources
+C:\Users\--------------------\source\repos\project\project\obj\Debug\softeng_project.AdminAddsProduct.resources
+C:\Users\--------------------\source\repos\project\project\obj\Debug\project.admindashbord.resources
+C:\Users\--------------------\source\repos\project\project\obj\Debug\project.adminuser.resources
+C:\Users\--------------------\source\repos\project\project\obj\Debug\softeng_project.catagory.resources
+C:\Users\--------------------\source\repos\project\project\obj\Debug\softeng_project.User.resources
+C:\Users\--------------------\Desktop\project\project\bin\Debug\project.exe.config
+C:\Users\--------------------\Desktop\project\project\bin\Debug\project.exe
+C:\Users\--------------------\Desktop\project\project\bin\Debug\project.pdb
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.csproj.AssemblyReference.cache
+C:\Users\--------------------\Desktop\project\project\obj\Debug\softeng_project.AdminAddsProduct.resources
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.admindashbord.resources
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.adminuser.resources
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.caherorder.resources
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.login.resources
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.main_form.resources
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.maincasher.resources
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.Properties.Resources.resources
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.csproj.GenerateResource.cache
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.csproj.CoreCompileInputs.cache
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.exe
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.pdb
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.adduser.resources
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.catgoury.resources
+C:\Users\--------------------\Desktop\project\project\bin\Debug\EntityFramework.dll
+C:\Users\--------------------\Desktop\project\project\bin\Debug\EntityFramework.xml
+C:\Users\--------------------\Desktop\project\project\obj\Debug\project.csproj.Up2Date
+C:\Users\--------------------\Desktop\project\project\bin\Debug\App.config
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\bin\Debug\App.config
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\bin\Debug\project.exe.config
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\bin\Debug\project.exe
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\bin\Debug\project.pdb
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\bin\Debug\EntityFramework.dll
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\bin\Debug\EntityFramework.xml
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.csproj.AssemblyReference.cache
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.adduser.resources
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\softeng_project.AdminAddsProduct.resources
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.admindashbord.resources
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.adminuser.resources
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.caherorder.resources
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.catgoury.resources
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.login.resources
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.main_form.resources
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.maincasher.resources
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.Properties.Resources.resources
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.csproj.GenerateResource.cache
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.csproj.CoreCompileInputs.cache
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.csproj.Up2Date
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.exe
+C:\Users\--------------------\Desktop\hglav,u\مجلد جديد\project\project\obj\Debug\project.pdb
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.csproj.AssemblyReference.cache
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.adduser.resources
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\softeng_project.AdminAddsProduct.resources
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.admindashbord.resources
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.adminuser.resources
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.caherorder.resources
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.catgoury.resources
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.login.resources
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.main_form.resources
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.maincasher.resources
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.Properties.Resources.resources
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.csproj.GenerateResource.cache
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.csproj.CoreCompileInputs.cache
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.exe
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.pdb
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\bin\Debug\App.config
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\bin\Debug\project.exe.config
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\bin\Debug\project.exe
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\bin\Debug\project.pdb
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\bin\Debug\EntityFramework.dll
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\bin\Debug\EntityFramework.xml
+C:\Users\--------------------\Desktop\وووو\مجلد جديد\project\project\obj\Debug\project.csproj.Up2Date
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.csproj.AssemblyReference.cache
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\softeng_project.AdminAddsProduct.resources
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.admindashbord.resources
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.adminuser.resources
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.caherorder.resources
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.catgoury.resources
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.login.resources
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.main_form.resources
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.maincasher.resources
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.Properties.Resources.resources
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.csproj.GenerateResource.cache
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.csproj.CoreCompileInputs.cache
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.exe
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.pdb
+C:\Users\--------------------\Desktop\sample\project\project\bin\Debug\App.config
+C:\Users\--------------------\Desktop\sample\project\project\bin\Debug\project.exe.config
+C:\Users\--------------------\Desktop\sample\project\project\bin\Debug\project.exe
+C:\Users\--------------------\Desktop\sample\project\project\bin\Debug\project.pdb
+C:\Users\--------------------\Desktop\sample\project\project\bin\Debug\EntityFramework.dll
+C:\Users\--------------------\Desktop\sample\project\project\bin\Debug\EntityFramework.xml
+C:\Users\--------------------\Desktop\sample\project\project\obj\Debug\project.csproj.Up2Date

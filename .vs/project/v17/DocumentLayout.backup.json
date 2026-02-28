@@ -1,0 +1,469 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\--------------------\\Desktop\\sample\\project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\caherorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\caherorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\caherorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\caherorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\catgoury.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\catgoury.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\adminaddsproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\adminaddsproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|c:\\users\\--------------------\\desktop\\sample\\project\\project\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\adminaddsproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\adminaddsproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\admindashbord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\admindashbord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\admindashbord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\admindashbord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\adminuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\adminuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\adminuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\adminuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\catgoury.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\catgoury.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\main form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\main form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\main form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\main form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|c:\\users\\--------------------\\desktop\\sample\\project\\project\\maincasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\maincasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\maincasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\maincasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\main form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\main form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\main form.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\main form.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\caherorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\caherorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\maincasher.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\maincasher.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\adminaddsproduct.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\adminaddsproduct.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\admindashbord.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\admindashbord.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\catgoury.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\catgoury.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\adminuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\adminuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE306E9-0675-4498-9F83-A1F9381457EA}|project\\project.csproj|solutionrelative:project\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminAddsProduct.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\AdminAddsProduct.cs",
+              "RelativeDocumentMoniker": "project\\AdminAddsProduct.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\AdminAddsProduct.cs [Design]",
+              "RelativeToolTip": "project\\AdminAddsProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T21:40:40.18Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminAddsProduct.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\AdminAddsProduct.cs",
+              "RelativeDocumentMoniker": "project\\AdminAddsProduct.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\AdminAddsProduct.cs",
+              "RelativeToolTip": "project\\AdminAddsProduct.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwCIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T23:38:48.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "caherorder.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\caherorder.cs",
+              "RelativeDocumentMoniker": "project\\caherorder.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\caherorder.cs [Design]*",
+              "RelativeToolTip": "project\\caherorder.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T22:22:26.082Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "caherorder.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\caherorder.cs",
+              "RelativeDocumentMoniker": "project\\caherorder.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\caherorder.cs*",
+              "RelativeToolTip": "project\\caherorder.cs*",
+              "ViewState": "AgIAAKgCAAAAAAAAAAAqwMsCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T22:25:50.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "catgoury.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\catgoury.cs",
+              "RelativeDocumentMoniker": "project\\catgoury.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\catgoury.cs [Design]",
+              "RelativeToolTip": "project\\catgoury.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T16:40:53.398Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "admindashbord.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\admindashbord.cs",
+              "RelativeDocumentMoniker": "project\\admindashbord.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\admindashbord.cs",
+              "RelativeToolTip": "project\\admindashbord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T23:21:16.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "admindashbord.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\admindashbord.cs",
+              "RelativeDocumentMoniker": "project\\admindashbord.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\admindashbord.cs [Design]",
+              "RelativeToolTip": "project\\admindashbord.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T21:01:57.738Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\Model1.edmx",
+              "RelativeDocumentMoniker": "project\\Model1.edmx",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "project\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-05-17T00:10:15.887Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "adminuser.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\adminuser.cs",
+              "RelativeDocumentMoniker": "project\\adminuser.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\adminuser.cs",
+              "RelativeToolTip": "project\\adminuser.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAApwBEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T17:47:47.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "adminuser.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\adminuser.cs",
+              "RelativeDocumentMoniker": "project\\adminuser.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\adminuser.cs [Design]",
+              "RelativeToolTip": "project\\adminuser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T09:36:16.061Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "catgoury.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\catgoury.cs",
+              "RelativeDocumentMoniker": "project\\catgoury.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\catgoury.cs",
+              "RelativeToolTip": "project\\catgoury.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T23:05:55.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "login.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\login.cs",
+              "RelativeDocumentMoniker": "project\\login.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\login.cs",
+              "RelativeToolTip": "project\\login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T17:08:33.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\login.cs",
+              "RelativeDocumentMoniker": "project\\login.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\login.cs [Design]",
+              "RelativeToolTip": "project\\login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T17:08:31.482Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "main form.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\main form.cs",
+              "RelativeDocumentMoniker": "project\\main form.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\main form.cs",
+              "RelativeToolTip": "project\\main form.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAmwPEAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T14:44:24.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "main form.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\main form.cs",
+              "RelativeDocumentMoniker": "project\\main form.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\main form.cs [Design]",
+              "RelativeToolTip": "project\\main form.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T22:11:39.164Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "maincasher.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\maincasher.cs",
+              "RelativeDocumentMoniker": "project\\maincasher.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\maincasher.cs",
+              "RelativeToolTip": "project\\maincasher.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T17:15:04.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "maincasher.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\maincasher.cs",
+              "RelativeDocumentMoniker": "project\\maincasher.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\maincasher.cs [Design]",
+              "RelativeToolTip": "project\\maincasher.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T22:14:43.09Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "main form.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\main form.Designer.cs",
+              "RelativeDocumentMoniker": "project\\main form.Designer.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\main form.Designer.cs",
+              "RelativeToolTip": "project\\main form.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T14:16:28.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "main form.resx",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\main form.resx",
+              "RelativeDocumentMoniker": "project\\main form.resx",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\main form.resx",
+              "RelativeToolTip": "project\\main form.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-05-16T23:51:56.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "caherorder.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\caherorder.Designer.cs",
+              "RelativeDocumentMoniker": "project\\caherorder.Designer.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\caherorder.Designer.cs",
+              "RelativeToolTip": "project\\caherorder.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T19:42:22.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "maincasher.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\maincasher.Designer.cs",
+              "RelativeDocumentMoniker": "project\\maincasher.Designer.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\maincasher.Designer.cs",
+              "RelativeToolTip": "project\\maincasher.Designer.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAArwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T23:13:24.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\App.config",
+              "RelativeDocumentMoniker": "project\\App.config",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\App.config",
+              "RelativeToolTip": "project\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-06T14:42:54.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdminAddsProduct.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\AdminAddsProduct.Designer.cs",
+              "RelativeDocumentMoniker": "project\\AdminAddsProduct.Designer.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\AdminAddsProduct.Designer.cs",
+              "RelativeToolTip": "project\\AdminAddsProduct.Designer.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAABkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T03:49:41.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "admindashbord.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\admindashbord.Designer.cs",
+              "RelativeDocumentMoniker": "project\\admindashbord.Designer.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\admindashbord.Designer.cs",
+              "RelativeToolTip": "project\\admindashbord.Designer.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAswBgBAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T21:41:04.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "adminuser.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\adminuser.Designer.cs",
+              "RelativeDocumentMoniker": "project\\adminuser.Designer.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\adminuser.Designer.cs",
+              "RelativeToolTip": "project\\adminuser.Designer.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAkwKkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T23:55:53.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "catgoury.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\catgoury.Designer.cs",
+              "RelativeDocumentMoniker": "project\\catgoury.Designer.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\catgoury.Designer.cs",
+              "RelativeToolTip": "project\\catgoury.Designer.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAUwE0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T19:42:29.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "login.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\login.Designer.cs",
+              "RelativeDocumentMoniker": "project\\login.Designer.cs",
+              "ToolTip": "C:\\Users\\--------------------\\Desktop\\sample\\project\\project\\login.Designer.cs",
+              "RelativeToolTip": "project\\login.Designer.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAIAwwIMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T23:46:52.402Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
